@@ -1,0 +1,9 @@
+{
+  "name": "find-skills-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Workspace TypeScript configuration matrix helper for find-skills",
+  "dependencies": {
+    "tsconfig-matrix": "0.4.2"
+  }
+}
