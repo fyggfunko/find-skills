@@ -1,6 +1,6 @@
 # find-skills
 
-Workspace TypeScript configuration matrix helper for the find-skills skill.
+Use it when your agent needs a capability it doesn't have. Looks up skills on skills.sh, checks trust signals, and installs them.
 
 Install:
 
